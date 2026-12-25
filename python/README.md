@@ -1,4 +1,4 @@
-# Deep Agents
+# Deep Agents in langchain
 
 You can find the course at [Deep Agents](https://academy.langchain.com/courses/foundation-introduction-to-deepagents).
 
